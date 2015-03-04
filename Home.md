@@ -16,7 +16,7 @@ Para virar mestre do Lidiun Framework e dominar completamente a ferramenta, leia
 Colabore com nosso framework.<br>
 Você pode colaborar com o core do Lidiun ou criando plugins.<br><br>
 https://github.com/dyonenedi/lidiun-framework.git<br>
-https://github.com/dyonenedi/lidiun-app.git<br>
+https://github.com/dyonenedi/lidiun-plugin.git<br>
 
 
 ### Contate-nos
